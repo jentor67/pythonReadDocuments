@@ -1,2 +1,2 @@
 # pythonReadDocuments
-This program read word and pdf files 
+This Project reads word(docx,doc,rtf) and pdf files 
